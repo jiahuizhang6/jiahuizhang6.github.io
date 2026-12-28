@@ -7,22 +7,22 @@ redirect_from:
   - /about.html
 ---
 
-I am an incoming UIUC CS PhD student and my advisor will be [Prof. Dean Pospisil](https://psychology.illinois.edu/directory/profile/deanp). Currently, I am a Research Assistant at the [University of Illinois Urbana–Champaign](https://illinois.edu/), working with [Prof. Ruoqing Zhu](https://sites.google.com/site/teazrq/) (Department of Statistics) and [Prof. Haohan Wang](https://www.cs.cmu.edu/~haohanw/) (School of Information Sciences). I hold an M.S. in Statistics from the [University of Washington](https://www.washington.edu/) and a B.S. in Mathematics from the [University of Liverpool](https://www.liverpool.ac.uk/) (Class I Honours). During my master's study, I was fortuned to be advised by [Prof. Bo Zhang](https://www.fredhutch.org/en/faculty-lab-directory/zhang-bo.html) (Department of Biostatistics & Fred Hutch).
+I am a Ph.D. student in Computer Science at the [University of Illinois Urbana–Champaign](https://illinois.edu/), advised by [Prof. Dean Pospisil](https://psychology.illinois.edu/directory/profile/deanp). I develop methods for estimating high-dimensional quantities from limited data, with applications in neuroscience. With [Prof. Ruoqing Zhu](https://sites.google.com/site/teazrq/), I study how to estimate treatment effects when one person’s treatment can affect another person’s outcome.
 
-My current research focuses on developing estimators for high-dimensional quantities in neuroscience and causal inference. Previously, I worked on personalized linear mixed effect model, developing a heteroscedastic regression framework to uncover heterogeneity in Alzheimer’s disease and cross disease associations. I also worked on microsimulation models for HIV vaccines efficacy (with Bayesian rejection and MCMC) and EEG-based disease classification using machine learning models. 
+Previously, I worked with [Prof. Haohan Wang](https://www.cs.cmu.edu/~haohanw/) on personalized regression models to study how genetic differences among patients with Alzheimer’s disease relate to cognitive performance.
 
-Feel free to connect if you share similar interests or are interested in collaboration.
+I earned an M.S. in Statistics from the [University of Washington](https://www.washington.edu/), where I worked with [Prof. Bo Zhang](https://www.fredhutch.org/en/faculty-lab-directory/zhang-bo.html) on HIV prevention and EEG-based classification of cerebral malaria. I hold a B.S. in Mathematics with First Class Honours from the [University of Liverpool](https://www.liverpool.ac.uk/).
 
 Research Interests
 ======
-- **Computational Neuroscience** — Generalized Trace estimitations
-- **Causal inference** — treatment-effect estimation under interference
-- **Machine Learning** — optimization & ML + Causal Inference/Neuroscience/Biostatistics/...
-- **Biostatistics** — develop novel statistical models to solve biomedical problems like Alzheimer's heterogeneity, vaccine efficacy, malaria classification,...
+- **Computational neuroscience** — estimating population-average generalized traces from neural data
+- **Causal inference** — estimating treatment effects under interference
+- **Machine learning** — optimization and statistical learning for biomedical data
+- **Biostatistics** — statistical genomics, HIV prevention, and EEG-based diagnosis
 
 News
 ======
+- **September 2026** — Ziyu Yu, Xingcai Zhang, Haohan Wang, and I published [our study of genetic differences and cognitive performance in Alzheimer’s disease](https://doi.org/10.1038/s44400-026-00124-5) in *npj Dementia*.
 - **2025** — Two co-authored papers on EEG-based diagnosis of cerebral malaria appeared in *Clinical Infectious Diseases* and the *American Journal of Tropical Medicine and Hygiene*.
 
-
-You can find a full list of my work on the [Publications](/publications/) page and my complete background on my [CV](/cv/). Feel free to reach out at [zjh68688@gmail.com](mailto:zjh68688@gmail.com).
+You can find more about my work on my [Publications](/publications/) and [CV](/cv/) pages. Feel free to reach out at [zjh68688@gmail.com](mailto:zjh68688@gmail.com).
