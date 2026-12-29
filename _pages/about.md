@@ -7,11 +7,11 @@ redirect_from:
   - /about.html
 ---
 
-I am a Ph.D. student in Computer Science at the [University of Illinois Urbana–Champaign](https://illinois.edu/), advised by [Prof. Dean Pospisil](https://psychology.illinois.edu/directory/profile/deanp). I develop methods for estimating high-dimensional quantities from limited data, with applications in neuroscience. With [Prof. Ruoqing Zhu](https://sites.google.com/site/teazrq/), I study how to estimate treatment effects when one person’s treatment can affect another person’s outcome.
+I am a Ph.D. student in Computer Science at the [University of Illinois Urbana–Champaign](https://illinois.edu/), advised by [Prof. Dean Pospisil](https://psychology.illinois.edu/directory/profile/deanp). I hold an M.S. in Statistics from the [University of Washington](https://www.washington.edu/) and a B.S. in Mathematics with First Class Honours from the [University of Liverpool](https://www.liverpool.ac.uk/).
 
-Previously, I worked with [Prof. Haohan Wang](https://www.cs.cmu.edu/~haohanw/) on personalized regression models to study how genetic differences among patients with Alzheimer’s disease relate to cognitive performance.
+My current research focuses on estimating high-dimensional quantities in neuroscience and treatment effects under interference. With [Prof. Ruoqing Zhu](https://sites.google.com/site/teazrq/), I use covariate similarity to construct graphs that represent potential interference between individuals. We use exposure measures derived from these graphs as inputs to neural networks to estimate treatment effects. Previously, I worked with [Prof. Haohan Wang](https://www.cs.cmu.edu/~haohanw/) on personalized linear mixed-effects models, developing a heteroscedastic regression framework to uncover heterogeneity in Alzheimer’s disease and identify cross-disease associations. I also worked with [Prof. Bo Zhang](https://www.fredhutch.org/en/faculty-lab-directory/zhang-bo.html) on microsimulation models to estimate the efficacy of antibody-based HIV prevention using Bayesian rejection sampling and MCMC, and on EEG-based disease classification using machine learning.
 
-I earned an M.S. in Statistics from the [University of Washington](https://www.washington.edu/), where I worked with [Prof. Bo Zhang](https://www.fredhutch.org/en/faculty-lab-directory/zhang-bo.html) on HIV prevention and EEG-based classification of cerebral malaria. I hold a B.S. in Mathematics with First Class Honours from the [University of Liverpool](https://www.liverpool.ac.uk/).
+Feel free to connect if you share similar interests or are interested in collaboration.
 
 Research Interests
 ======
