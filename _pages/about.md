@@ -15,7 +15,7 @@ Feel free to connect if you share similar interests or are interested in collabo
 
 Research Interests
 ======
-- **Computational neuroscience** — estimating population-average generalized traces from neural data
+- **Computational neuroscience** — estimating population-average generalized traces
 - **Causal inference** — estimating treatment effects under interference
 - **Machine learning** — optimization and statistical learning for biomedical data
 - **Biostatistics** — statistical genomics, HIV prevention, and EEG-based diagnosis
